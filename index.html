@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Santhiya design portfolio</title>
+<meta name="description" content="A one-page portfolio website for Santhiya, an AI animator and graphic designer in Coimbatore. It shows two short animations that play on the page, thirty-six posters and video thumbnails that open larger, from a cartoon grandparent series to product designs, work experience, skills, education and contact details. Bright marigold and magenta poster look. Also called a designer website, showreel page or online resume.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+
+<style>
+:root{color-scheme:light;--sun:#ffbf1f;--bg:#ffffff;--ink:#2b0a1c;--pink:#b5124f;--deep:#8e0d43;--line:#2b0a1c33;--mat:#ffe9ae}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Anek Latin","Anek Tamil",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px,calc(50vw - 620px))}
+h1,h2,h3{line-height:1.05;margin:0;text-wrap:balance;font-stretch:112%}
+h1{font-size:clamp(44px,7vw,80px);font-weight:800}
+h2{font-size:clamp(32px,4.4vw,50px);font-weight:800}
+h3{font-size:21px;font-weight:700;font-stretch:100%}
+p{margin:0;max-width:60ch}
+a{color:inherit}a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:clamp(16px,3vw,36px)}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{background:var(--sun);padding-top:12px;display:block}
+.hero>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}
+.hero p{font-size:20px;margin:18px 0 26px;max-width:30ch}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;background:var(--deep);color:#fff;font-weight:700;text-decoration:none;border-radius:4px}
+.btn:hover{background:#5d0629}
+.intro{margin:14px 0 32px}
+.row{display:flex;gap:24px;margin-bottom:36px}.row:last-child{margin-bottom:0}figure{margin:0;flex:var(--r) 1 0}img{display:block;width:100%;height:auto}
+figure button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}button:focus-visible{outline:4px solid var(--pink);outline-offset:4px}
+figcaption{padding-top:12px}figcaption span{display:block;font-size:15px}
+.pile{position:relative;aspect-ratio:76/60}.pile img{position:absolute;box-shadow:8px 10px 0 #2b0a1c40}
+.pile img:nth-child(1){width:88%;right:0;top:0}.pile img:nth-child(2){width:31%;left:0;bottom:0;transform:rotate(-5deg)}.pile img:nth-child(3){width:50%;right:3%;bottom:2%;transform:rotate(4deg)}
+figcaption b{display:block;font-size:15px;color:var(--pink)}dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:100%;height:100%}dialog[open]{display:grid;place-items:center}dialog::backdrop{background:#16040dee}
+dialog img{width:auto;max-width:94vw;max-height:calc(100dvh - 110px)}dialog button{min-height:48px;padding:0 26px;border:0;border-radius:4px;background:#ffbf1f;color:#2b0a1c;font:700 17px "Anek Latin",sans-serif;cursor:pointer}
+.reel{background:var(--deep);color:#fff}
+.reel>div:first-child{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;align-items:center}.reel span{font-size:15px;display:block;margin-top:10px}
+.reel p{margin-top:14px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,88px)}
+ul{list-style:none;margin:22px 0 0;padding:0}li{padding:14px 0;border-top:1px solid var(--line)}
+dl{margin:22px 0 0}dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+dt{font-weight:700}dd{margin:0}
+.contact{background:var(--sun)}.contact dl{max-width:640px}
+.contact p{margin-top:14px}
+footer{padding:20px max(5vw,16px,calc(50vw - 620px));font-size:15px;background:var(--sun);border-top:1px solid var(--line)}
+@media(max-width:640px){.hero>div,.reel>div:first-child,.about{grid-template-columns:minmax(0,1fr)}.row{flex-direction:column;gap:32px;margin-bottom:32px}figure{flex:none}}
+.slot i{width:0;height:0;margin:0 auto 20px;border:solid transparent;border-width:34px 0 34px 56px;border-left-color:#ffbf1f}.slot:hover i{border-left-color:#fff}.slot{aspect-ratio:16/9;display:grid;place-content:center;text-align:center;text-underline-offset:5px;background:linear-gradient(#1c0712a6,#1c0712a6),url(images/image-01.jpg) 50% 52%/cover;font-weight:700;font-size:20px;padding:12px}
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,6fr);gap:6px 28px;padding:24px 0;border-top:1px solid var(--line)}.job h3{font-size:26px}.job p{color:var(--pink);font-weight:700}
+.jobs{margin-top:28px}.contact a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;overflow-wrap:anywhere}.contact dd{align-self:center}.contact dt{align-self:center}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr)}.contact dl div{grid-template-columns:5.2em minmax(0,1fr)}.contact a{font-size:16px}h1{font-size:44px}}
+.clips{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 24px;margin-top:36px}.clip h3{margin-top:12px}video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#2b0a1c}
+@media(max-width:640px){.clips{grid-template-columns:minmax(0,1fr)}}
+</style><style>@font-face {
+  font-family: 'Anek Latin';
+  font-style: normal;
+  font-weight: 400 800;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  src: url(fonts/font-01.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {
+  font-family: 'Anek Tamil';
+  font-style: normal;
+  font-weight: 400 800;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  src: url(fonts/font-02.woff2) format('woff2');
+  unicode-range: U+0964-0965, U+0B82-0BFA, U+200C-200D, U+20B9, U+25CC;
+}@font-face {
+  font-family: 'Anek Tamil';
+  font-style: normal;
+  font-weight: 400 800;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  src: url(fonts/font-03.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}</style></head><body>
+
+<header class="band hero"><nav aria-label="Main"><a href="#animation">Animation</a><a href="#characters">Characters</a><a href="#stories">Stories</a><a href="#songs">Songs</a><a href="#ocean">Ocean</a><a href="#posters">Products</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div><section><h1>Santhiya</h1><p>AI animator and graphic designer. Children’s animation, posters and social media creatives, from Coimbatore.</p><a class="btn" href="#animation">See the work</a></section>
+<div class="pile"><img src="images/image-02.jpg" width="1672" height="941" alt="Cartoon grandpa leaping away while grandma holds a bull by its rope"><img src="images/image-03.jpg" width="1024" height="1536" alt="Grandpa vs Grandma poster in Tamil"><img src="images/image-04.jpg" width="1536" height="1024" alt="Poster for headphones, with a boy lost in music"></div></div></header>
+
+<main><section class="band reel" id="animation"><div><div><h2>Animation</h2><p>AI-assisted animation for children’s stories and YouTube, and short product ads for Instagram.</p><p><a href="https://www.instagram.com/reel/DdTv4rzz9eS/">One animated reel</a> has more than 224,000 likes on Instagram.</p><p>More animation is on <a href="https://www.instagram.com/santhiya_horizon7/">santhiya_horizon7</a>, and ads are on <a href="https://www.instagram.com/santhiya7.adstudio/">santhiya7.adstudio</a>.</p></div><div class="clip"><video id="v-family" src="videos/video-01.mp4" poster="images/image-05.jpg" width="1280" height="720" controls playsinline preload="none" aria-label="Small Hearts, Big Family"></video><h3>Small Hearts, Big Family</h3><span>A calf makes room for two little goats. 38 seconds</span></div></div>
+<div class="clips"><div class="clip"><video id="v-chicks" src="videos/video-02.mp4" poster="images/image-06.jpg" width="1264" height="720" controls playsinline preload="none" aria-label="Chef Chicks Chaos"></video><h3>Chef Chicks Chaos</h3><span>Three chefs fall out over the cooking. 10 seconds</span></div><div class="clip"><a class="slot" href="https://www.instagram.com/reel/Da-eVzoMLDU/"><i></i>Watch on Instagram</a><h3>Nutella ad</h3><span>Concept piece, made for practice. Not commissioned by the brand.</span></div></div></section>
+<section class="band" id="characters"><h2>Grandpa and Grandma</h2><p class="intro">One couple, nine stories. Posters and video thumbnails built around the same two characters. Select one to see it larger.</p>
+<div class="row"><figure style="--r:0.667"><button type="button" aria-label="Enlarge தாத்தா vs பாட்டி"><img decoding="async" src="images/image-03.jpg" width="1024" height="1536" loading="lazy" alt="தாத்தா vs பாட்டி poster"></button><figcaption><h3 lang="ta">தாத்தா vs பாட்டி</h3><span>Grandpa vs Grandma. A fight over one bottle.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge தாத்தா ஓட, பாட்டி மோத"><img decoding="async" src="images/image-02.jpg" width="1672" height="941" loading="lazy" alt="தாத்தா ஓட, பாட்டி மோத poster"></button><figcaption><h3 lang="ta">தாத்தா ஓட, பாட்டி மோத</h3><span>Grandpa runs, Grandma takes on the bull.</span></figcaption></figure></div>
+<div class="row"><figure style="--r:1.777"><button type="button" aria-label="Enlarge Love Me Too"><img decoding="async" src="images/image-07.jpg" width="1672" height="941" loading="lazy" alt="Love Me Too poster"></button><figcaption><h3>Love Me Too</h3><span>Two little goats wait for their share of the cuddles.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Small Hearts, Big Love"><img decoding="async" src="images/image-08.jpg" width="1672" height="941" loading="lazy" alt="Small Hearts, Big Love poster"></button><figcaption><h3>Small Hearts, Big Love</h3><span>Bath time for two little goats, while the calf looks on.</span></figcaption></figure></div>
+<div class="row"><figure style="--r:0.563"><button type="button" aria-label="Enlarge மகிழ்வோம்"><img decoding="async" src="images/image-09.jpg" width="941" height="1672" loading="lazy" alt="மகிழ்வோம் poster"></button><figcaption><h3 lang="ta">மகிழ்வோம்</h3><span>Let’s rejoice. A dance in the kitchen, with an audience.</span></figcaption></figure>
+<figure style="--r:1.250"><button type="button" aria-label="Enlarge காதலும் களமும்"><img decoding="async" src="images/image-10.jpg" width="1402" height="1122" loading="lazy" alt="காதலும் களமும் poster"></button><figcaption><h3 lang="ta">காதலும் களமும்</h3><span>Love and the field. A couple and the farm they work together.</span></figcaption></figure>
+<figure style="--r:1.333"><button type="button" aria-label="Enlarge இளமை திரும்புதே"><img decoding="async" src="images/image-11.jpg" width="1448" height="1086" loading="lazy" alt="இளமை திரும்புதே poster"></button><figcaption><h3 lang="ta">இளமை திரும்புதே</h3><span>Youth returns. A wild ride through the hills.</span><b>Concept design.</b></figcaption></figure></div>
+<div class="row"><figure style="--r:1.500"><button type="button" aria-label="Enlarge பாட்டி Friend, தாத்தா Mind"><img decoding="async" src="images/image-12.jpg" width="1536" height="1024" loading="lazy" alt="பாட்டி Friend, தாத்தா Mind poster"></button><figcaption><h3 lang="ta">பாட்டி Friend, தாத்தா Mind</h3><span>A TV remote, a charming friend and one jealous look.</span></figcaption></figure>
+<figure style="--r:1.500"><button type="button" aria-label="Enlarge Subway Run"><img decoding="async" src="images/image-13.jpg" width="1536" height="1024" loading="lazy" alt="Subway Run poster"></button><figcaption><h3>Subway Run</h3><span>The couple dropped into a running game.</span></figcaption></figure></div>
+</section>
+<section class="band" id="stories" style="background:var(--mat)"><h2>Story posters</h2><p class="intro">Friendship, family and small frights.</p>
+<div class="row"><figure style="--r:0.562"><button type="button" aria-label="Enlarge குட்டியின் யானை நண்பன்"><img decoding="async" src="images/image-14.jpg" width="940" height="1672" loading="lazy" alt="குட்டியின் யானை நண்பன் poster"></button><figcaption><h3 lang="ta">குட்டியின் யானை நண்பன்</h3><span>The little one’s elephant friend. A blessing at the temple.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Three Hearts"><img decoding="async" src="images/image-15.jpg" width="1672" height="941" loading="lazy" alt="Three Hearts poster"></button><figcaption><h3>Three Hearts</h3><span>A calf and two kids set out together at sunset.</span></figcaption></figure></div>
+<div class="row"><figure style="--r:0.800"><button type="button" aria-label="Enlarge எலிக்கு சைக்கிள் சொல்லிக் கொடுத்த பையன்"><img decoding="async" src="images/image-16.jpg" width="1122" height="1402" loading="lazy" alt="எலிக்கு சைக்கிள் சொல்லிக் கொடுத்த பையன் poster"></button><figcaption><h3 lang="ta">எலிக்கு சைக்கிள் சொல்லிக் கொடுத்த பையன்</h3><span>The boy who taught a mouse to ride a bicycle.</span></figcaption></figure>
+<figure style="--r:1.500"><button type="button" aria-label="Enlarge Ghost Room Adventure"><img decoding="async" src="images/image-17.jpg" width="1536" height="1024" loading="lazy" alt="Ghost Room Adventure poster"></button><figcaption><h3>Ghost Room Adventure</h3><span>A friendly ghost drops in at bedtime.</span><b>Concept design, made for practice.</b></figcaption></figure></div>
+<div class="row"><figure style="--r:1.777"><button type="button" aria-label="Enlarge Little Petal Friends"><img decoding="async" src="images/image-18.jpg" width="1672" height="941" loading="lazy" alt="Little Petal Friends poster"></button><figcaption><h3>Little Petal Friends</h3><span>Rose children and forest friends run through a valley of flowers.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Homework Trouble"><img decoding="async" src="images/image-19.jpg" width="1672" height="941" loading="lazy" alt="Homework Trouble poster"></button><figcaption><h3>Homework Trouble</h3><span>Same homework, different drama. A cat and a mouse will not let him finish.</span><b>Concept design, made for practice.</b></figcaption></figure></div>
+<div class="row"><figure style="--r:1.777"><button type="button" aria-label="Enlarge Chef Chicks Chaos"><img decoding="async" src="images/image-20.jpg" width="1672" height="941" loading="lazy" alt="Chef Chicks Chaos poster"></button><figcaption><h3>Chef Chicks Chaos</h3><span>Three little chefs, one kitchen, no peace.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Small Hearts, Big Family"><img decoding="async" src="images/image-21.jpg" width="1672" height="941" loading="lazy" alt="Small Hearts, Big Family poster"></button><figcaption><h3>Small Hearts, Big Family</h3><span>A cow, a calf and two kids asleep in the straw.</span></figcaption></figure></div>
+<div class="row"><figure style="--r:1.777"><button type="button" aria-label="Enlarge Birthday Car Adventure"><img decoding="async" src="images/image-22.jpg" width="1672" height="941" loading="lazy" alt="Birthday Car Adventure poster"></button><figcaption><h3>Birthday Car Adventure</h3><span>Muddy wheels, a big cake and an auto rickshaw at the party.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Baby Car’s Play Day"><img decoding="async" src="images/image-23.jpg" width="1672" height="941" loading="lazy" alt="Baby Car’s Play Day poster"></button><figcaption><h3>Baby Car’s Play Day</h3><span>Six small cars take over the playground.</span></figcaption></figure></div>
+</section>
+<section class="band" id="songs"><h2>Songs and dance</h2><p class="intro">Title art and posters for music videos and love stories.</p>
+<div class="row"><figure style="--r:0.750"><button type="button" aria-label="Enlarge காதல் ராகம்"><img decoding="async" src="images/image-24.jpg" width="1086" height="1448" loading="lazy" alt="காதல் ராகம் poster"></button><figcaption><h3 lang="ta">காதல் ராகம்</h3><span>Love’s melody. A moonlit carriage ride for two.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Lord Shiva and Parvathi"><img decoding="async" src="images/image-25.jpg" width="1672" height="941" loading="lazy" alt="Lord Shiva and Parvathi poster"></button><figcaption><h3>Lord Shiva and Parvathi</h3><span>Different paths, one divine love. A realistic, cinematic style.</span></figcaption></figure></div>
+<div class="row"><figure style="--r:1.777"><button type="button" aria-label="Enlarge Puratasi Dance"><img decoding="async" src="images/image-26.jpg" width="1672" height="941" loading="lazy" alt="Puratasi Dance poster"></button><figcaption><h3>Puratasi Dance</h3><span>Nadaswaram, drum and a yard full of dancing chicks.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Leafy Beats"><img decoding="async" src="images/image-27.jpg" width="1672" height="941" loading="lazy" alt="Leafy Beats poster"></button><figcaption><h3>Leafy Beats</h3><span>A band of little leaves drums and dances at the temple festival.</span></figcaption></figure></div>
+<div class="row"><figure style="--r:1.777"><button type="button" aria-label="Enlarge Little Feather Love"><img decoding="async" src="images/image-28.jpg" width="1672" height="941" loading="lazy" alt="Little Feather Love poster"></button><figcaption><h3>Little Feather Love</h3><span>Two birds dance under a full moon.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Panda Love Journey"><img decoding="async" src="images/image-29.jpg" width="1672" height="941" loading="lazy" alt="Panda Love Journey poster"></button><figcaption><h3>Panda Love Journey</h3><span>A scooter ride along the coast at sunset. Made just for fun.</span></figcaption></figure></div>
+</section>
+<section class="band" id="ocean" style="background:var(--mat)"><h2>Under the sea</h2><p class="intro">One ocean world, from festival greetings to dance numbers.</p>
+<div class="row"><figure style="--r:1.777"><button type="button" aria-label="Enlarge விநாயகர் சதுர்த்தி"><img decoding="async" src="images/image-30.jpg" width="1672" height="941" loading="lazy" alt="விநாயகர் சதுர்த்தி poster"></button><figcaption><h3 lang="ta">விநாயகர் சதுர்த்தி</h3><span>A Vinayagar Chaturthi greeting from the sea floor.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Moonlit Ocean"><img decoding="async" src="images/image-31.jpg" width="1672" height="941" loading="lazy" alt="Moonlit Ocean poster"></button><figcaption><h3>Moonlit Ocean</h3><span>A mother and daughter in a glowing coral city.</span></figcaption></figure></div>
+<div class="row"><figure style="--r:1.777"><button type="button" aria-label="Enlarge Funny Games"><img decoding="async" src="images/image-32.jpg" width="1672" height="941" loading="lazy" alt="Funny Games poster"></button><figcaption><h3>Funny Games</h3><span>Hopscotch, hoops and hidden treasure.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Ocean Explorer"><img decoding="async" src="images/image-33.jpg" width="1672" height="941" loading="lazy" alt="Ocean Explorer poster"></button><figcaption><h3>Ocean Explorer</h3><span>Dance beyond the waves, in matching lungis.</span></figcaption></figure></div>
+</section>
+<section class="band" id="posters"><h2>Product posters</h2><p class="intro">Food, shoes, sound and stationery. All are concept designs.</p>
+<div class="row"><figure style="--r:1.500"><button type="button" aria-label="Enlarge Headphones"><img decoding="async" src="images/image-04.jpg" width="1536" height="1024" loading="lazy" alt="Headphones poster"></button><figcaption><h3>Headphones</h3><span>Every Sound. The music brings back a boy’s memories of home.</span></figcaption></figure>
+<figure style="--r:1.599"><button type="button" aria-label="Enlarge Running shoes"><img decoding="async" src="images/image-34.jpg" width="1586" height="992" loading="lazy" alt="Running shoes poster"></button><figcaption><h3>Running shoes</h3><span>Move Faster, Go Further. The shoe caught in mid-stride.</span></figcaption></figure></div>
+<div class="row"><figure style="--r:1.777"><button type="button" aria-label="Enlarge Kalpana pen"><img decoding="async" src="images/image-35.jpg" width="1672" height="941" loading="lazy" alt="Kalpana pen poster"></button><figcaption><h3>Kalpana pen</h3><span>Write What You Imagine. A story world rises from the notebook.</span></figcaption></figure>
+<figure style="--r:1.777"><button type="button" aria-label="Enlarge Kinder Joy"><img decoding="async" src="images/image-36.jpg" width="1672" height="941" loading="lazy" alt="Kinder Joy poster"></button><figcaption><h3>Kinder Joy</h3><span>Surprise in Every Joy. The toy, the treat and a thumbs up.</span><b>Concept design, made for practice. Not commissioned by the brand.</b></figcaption></figure></div>
+<div class="row"><figure style="--r:0.706"><button type="button" aria-label="Enlarge Nutella"><img decoding="async" src="images/image-01.jpg" width="1054" height="1492" loading="lazy" alt="Nutella poster"></button><figcaption><h3>Nutella</h3><span>Spread the Joy. The jar in a swirl of chocolate and hazelnuts.</span><b>Concept design, made for practice. Not commissioned by the brand.</b></figcaption></figure>
+<figure style="--r:1.500"><button type="button" aria-label="Enlarge Sunday special biryani"><img decoding="async" src="images/image-37.jpg" width="1536" height="1024" loading="lazy" alt="Sunday special biryani poster"></button><figcaption><h3>Sunday special biryani</h3><span>Grandpa and Grandma serve the pot.</span></figcaption></figure>
+<figure style="--r:1.500"><button type="button" aria-label="Enlarge Burger"><img decoding="async" src="images/image-38.jpg" width="1536" height="1024" loading="lazy" alt="Burger poster"></button><figcaption><h3>Burger</h3><span>Built Like a Legend. Every layer flying into place.</span></figcaption></figure></div>
+</section>
+<section class="band" id="experience" style="background:var(--mat)"><h2>Experience</h2><div class="jobs">
+<div class="job"><h3>Bluefin</h3><div><p>AI Animator</p>April 2026 to present</div><div>AI-assisted animations for a children’s project series, keeping characters consistent and visual quality high throughout.</div></div>
+<div class="job"><h3>VGM Immigration</h3><div><p>Meta Advertising and Social Media Marketing</p>October 2025 to March 2026</div><div>Ran Facebook and Instagram ad campaigns. Designed AI-generated posters, promotional creatives and social media content.</div></div>
+<div class="job"><h3>Luna Kiddie Carnival</h3><div><p>AI Animator</p>July 2025 to September 2025</div><div>AI-assisted animations for children’s YouTube content, delivered on schedule with the creative team.</div></div></div></section>
+<section class="band about" id="skills"><div><h2>Skills</h2><dl><div><dt>Software</dt><dd>Photoshop, Illustrator, Premiere Pro, After Effects</dd></div><div><dt>Creative</dt><dd>AI animation, graphic design, video editing, visual storytelling</dd></div><div><dt>Marketing</dt><dd>Meta advertising, social media marketing</dd></div><div><dt>Languages</dt><dd>English, Tamil</dd></div></dl></div>
+<div><h2>Education</h2><dl><div><dt>2022</dt><dd>MSc Computer Science, KKC College, Namakkal</dd></div><div><dt>2020</dt><dd>BSc Computer Science, KKC College, Namakkal</dd></div><div><dt>2012</dt><dd>12th, Government Higher Secondary School, Pollachi</dd></div></dl></div></section></main>
+
+<section class="band contact" id="contact"><h2>Have a project or a job for me?</h2><p>I am based in Coimbatore and looking for work-from-home roles and freelance projects.</p><dl><div><dt>Phone</dt><dd><a href="tel:+919500659455">+91 95006 59455</a></dd></div><div><dt>Email</dt><dd><a href="mailto:santhiya.aura@gmail.com">santhiya.aura@gmail.com</a></dd></div><div><dt>Instagram</dt><dd><a href="https://www.instagram.com/santhiya_horizon7/">santhiya_horizon7</a> (animation)<br><a href="https://www.instagram.com/santhiya7.adstudio/">santhiya7.adstudio</a> (ads)</dd></div></dl></section>
+<footer>Santhiya, AI animator and graphic designer</footer>
+<dialog id="big" aria-label="Poster, enlarged"><img alt=""><button type="button">Close</button></dialog>
+<script>{const d=document.getElementById('big'),i=d.querySelector('img');
+document.querySelectorAll('figure button').forEach(b=>b.addEventListener('click',()=>{const m=b.querySelector('img');i.src=m.src;i.alt=m.alt;d.showModal()}));
+d.addEventListener('click',()=>d.close())}</script>
+</body></html>
